@@ -1,0 +1,23 @@
+.lake/
+/.cache/
+/.vscode/
+*.olean
+*.ilean
+*.trace
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.pem
+*.key
+
+# The research manuscripts and typesetting outputs are not distributed here.
+*.tex
+*.pdf
+*.aux
+*.log
+*.synctex.gz
+*.zip
+*.tar.gz

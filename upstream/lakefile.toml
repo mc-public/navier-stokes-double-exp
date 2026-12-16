@@ -1,0 +1,16 @@
+name = "DoubleExpProbe"
+packagesDir = "../.lake/packages"
+defaultTargets = ["PoolProbe"]
+
+[[require]]
+name = "lean-pool"
+git = "https://github.com/LeanPool/lean-pool"
+rev = "d68a429a64e611e3187fc28500c23f441e2e55b5"
+
+[[require]]
+name = "DoubleExp"
+path = ".."
+
+[[lean_lib]]
+name = "PoolProbe"
+leanOptions = { autoImplicit = false, warningAsError = true }

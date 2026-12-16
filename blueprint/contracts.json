@@ -1,0 +1,14 @@
+{
+  "version": "M1",
+  "encoding": "SHA-256 of UTF-8 text after universal newline normalization",
+  "modules": {
+    "DoubleExp/Setting.lean": "1453b50b94fec0aa45a6a062e0e131e50800b6bd192cc4076f1e892f3d1eac1c",
+    "DoubleExp/Targets.lean": "d36761e7817d4dec9cb46cb9af28ec49a162cfdc27741fc24cc9b97185aeed5c",
+    "DoubleExp/FiniteSlab.lean": "13befb4cd4f2afcc44351a882585727b628655b18bce99d3f77f939fbcd0ea45",
+    "DoubleExp/Local.lean": "b5608997d20a12d43ec6fa91e261533098e5f21d2ceba2cdfcd5758db886a4c6",
+    "DoubleExp/Selection.lean": "656b5216913e54a2f5b6ec5d99aea202952b243b11be2bea64040f5aa3d6c57d",
+    "DoubleExp/Assembly.lean": "451942ec7fa58f3dfcedb25f8049333100d0179c17d59b13ca7883dc3238926d",
+    "DoubleExp/Conjugation.lean": "c4169275d3edacbba3e273aa009739ba3d96ceeb87b9803ada23f83d75f6de31",
+    "DoubleExp/Gaussian.lean": "ee43aecded210eb8b700d77a4d497ba8d71ee559e5f4fff45dc4da3d6644ae2f"
+  }
+}
